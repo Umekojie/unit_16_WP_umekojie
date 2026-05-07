@@ -1,0 +1,15 @@
+Assignment Prompt: What are some of the benefits of Hacker News for developers and the tech community?
+
+For anyone working in software development, Hacker News (HN) is a lot more than just a simple news aggregator; 
+it’s a high-value resource for staying relevant in a fast-moving industry. One of the biggest benefits is the community
+itself. Because the site is run by Y Combinator and attracts serious engineers and founders, the comment sections are
+often more educational than the actual articles. You get to read firsthand accounts from experts who have built the 
+tools we use every day, which provides a level of "real-world" insight you just can't find on standard social media.
+
+Another huge plus is the "signal-to-noise" ratio. Hacker News is famously minimalist and focuses strictly on 
+intellectual curiosity. This helps developers cut through the marketing fluff and find early-stage libraries,
+security updates, and tech trends before they hit the mainstream. Finally, from a learning perspective—as we’ve 
+seen in our textbook—the Hacker News API is a fantastic playground for beginners. It’s free, public, and doesn't
+require a complex setup, making it the perfect tool for practicing how to fetch and process JSON data. Whether you
+are looking for a deep technical discussion or a project to sharpen your coding skills, Hacker News is an essential
+part of the tech ecosystem.
